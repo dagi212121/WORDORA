@@ -1,0 +1,2 @@
+# WORDORA
+privacy policy WORDORA
